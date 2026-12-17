@@ -1,24 +1,27 @@
 ### Hello, I'm Andrew Ellis 👋
 
-I'm a full-stack engineer building AI-driven tools for education. CS student at UTK
-(grad 2028) — currently interning at [AskNexus.ai](https://www.asknexus.ai) building LLM-powered analytics
-for school districts, and running the [Technology Outreach Foundation](https://www.tof24.org), a nonprofit
-I founded to expand STEM access for minority students.
+I'm a software engineer and a computer science junior at the University of Tennessee, Knoxville, graduating in May 2028. I also co-founded the [Technology Outreach Foundation](https://www.tof24.org) (TOF), a nonprofit that gives students laptops, ACT tutoring and college counseling.
+
+I'm looking for software engineering internships.
 
 **What I'm working on**
-- 🤖 LLM-driven dashboard generation pipelines ([AskNexus.ai](https://www.asknexus.ai))
-- 🎓 A learning management system for [TOF](https://www.tof24.org), architected with our CTO
-- 📊 Internal data dashboards for the Anderson Center for Entrepreneurship
+- **A learning management system for TOF:** designing the data models and services with our CTO, planned for 300 students (Next.js, PostgreSQL)
+- **[TOF's website](https://www.tof24.org):** rebuilt in Next.js, then moved from Vercel to AWS Lightsail with automated GitHub Actions deployments
+- **Balls, a mobile roguelite:** porting my JavaScript game to Unity for iOS, web and macOS, with 150+ tests and bots that playtest it. The code is private while I build it.
 
-**My Tech Stack**
-`TypeScript` `Python` `React` `Next.js` `FastAPI` `Node.js` `Azure`
+**What I've done**
+- **AskNexus.ai, software engineering intern:** helped build an LLM-driven pipeline that lets 500+ users create dashboards from plain English, and cut latency by 40% on data-heavy queries
+- **[Anderson Center for Entrepreneurship](https://github.com/Puriti275/ACEI-Dashboard), software engineering intern:** replaced spreadsheet reporting with a dashboard covering 5+ years of student data
+- **[Networked chess over TCP](https://github.com/Puriti275/CS303-Final-Project), team project:** built the networking in C++, including the text protocol the two players' programs use to talk to each other
 
-**Featured projects**
-- [ACEI-Dashboard](https://github.com/Puriti275/ACEI-Dashboard/tree/main) — internal data visualization tool, React + TypeScript
-- [Official-TOF-Website](https://www.tof24.org) — nonprofit site, Next.js/Tailwind
-- [Full-Stack E-Commerce Platform](https://www.tof24.org/merch.html) — Stripe-integrated merch store, Node/Express/MySQL
+**My tech stack**
 
-📫 aellis69@vols.utk.edu · [LinkedIn](linkedin.com/in/andrew-ellis275)
+`TypeScript` `JavaScript` `Python` `C++` `C#` `SQL`<br>
+`React` `Next.js` `Tailwind CSS` `FastAPI` `Node.js` `Unity`<br>
+`AWS` `Azure` `Docker` `Kubernetes` `GitHub Actions` `PostgreSQL`
+
+**Contact:** [aellis69@vols.utk.edu](mailto:aellis69@vols.utk.edu) or [LinkedIn](https://www.linkedin.com/in/andrew-ellis275)
+
 
 <!--
 **Puriti275/Puriti275** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
