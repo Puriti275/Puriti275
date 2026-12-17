@@ -10,7 +10,7 @@ I'm looking for software engineering internships.
 - **Balls, a mobile roguelite:** porting my JavaScript game to Unity for iOS, web and macOS, with 150+ tests and bots that playtest it. The code is private while I build it.
 
 **What I've done**
-- **[AskNexus.ai](asknexus.ai), software engineering intern:** helped build an LLM-driven pipeline that lets 500+ users create dashboards from plain English, and cut latency by 40% on data-heavy queries
+- **[AskNexus.ai](https://asknexus.ai), software engineering intern:** helped build an LLM-driven pipeline that lets 500+ users create dashboards from plain English, and cut latency by 40% on data-heavy queries
 - **[Anderson Center for Entrepreneurship](https://github.com/Puriti275/ACEI-Dashboard), software engineering intern:** replaced spreadsheet reporting with a dashboard covering 5+ years of student data
 - **[Networked chess over TCP](https://github.com/Puriti275/CS303-Final-Project), team project:** built the networking in C++, including the text protocol the two players' programs use to talk to each other
 
